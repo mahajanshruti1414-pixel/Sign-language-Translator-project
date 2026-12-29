@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sign Language Translator</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Sign Language Translator</h1>
+        <p>AI Based Real-Time Hand Gesture Recognition</p>
+    </header>
+
+    <main>
+
+        <section class="camera-section">
+
+            <h2>Live Camera Detection</h2>
+
+            <div class="camera-box">
+                <img src="{{ url_for('video_feed') }}"
+                     alt="Live Sign Language Camera">
+            </div>
+
+            <p class="instruction">
+                Show your hand in front of the camera.
+                The AI model will recognize your sign.
+            </p>
+
+        </section>
+
+        <section class="info-section">
+
+            <h2>How It Works</h2>
+
+            <div class="features">
+
+                <div class="feature">
+                    <h3>01. Hand Detection</h3>
+                    <p>Detects hand landmarks using MediaPipe.</p>
+                </div>
+
+                <div class="feature">
+                    <h3>02. Machine Learning</h3>
+                    <p>Random Forest classifies hand gestures.</p>
+                </div>
+
+                <div class="feature">
+                    <h3>03. Prediction</h3>
+                    <p>Displays the recognized alphabet.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Sign Language Translator | AI & ML Project</p>
+    </footer>
+
+</body>
+</html>
