@@ -1,0 +1,107 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: white;
+    text-align: center;
+}
+
+header {
+    background: #172554;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #dbeafe;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.camera-section,
+.info-section {
+    background: #1e293b;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 15px;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.camera-box {
+    background: black;
+    width: 100%;
+    max-width: 700px;
+    margin: auto;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.camera-box img {
+    width: 100%;
+    display: block;
+}
+
+.instruction {
+    margin-top: 20px;
+    color: #cbd5e1;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.feature {
+    background: #334155;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 200px;
+}
+
+.feature h3 {
+    color: #38bdf8;
+    margin-bottom: 12px;
+}
+
+.feature p {
+    color: #e2e8f0;
+    line-height: 1.5;
+}
+
+footer {
+    background: #172554;
+    padding: 20px;
+    color: #cbd5e1;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        width: 95%;
+    }
+}
